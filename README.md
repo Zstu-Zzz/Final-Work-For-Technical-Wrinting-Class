@@ -6,6 +6,11 @@
 
 本项目是一套技术写作交付物，围绕 **HarmonyOS 7** 的日常使用场景编写。文档以「先上手、再深入」的思路组织，先让读者在几分钟内完成首次使用，再按主题查阅具体操作。
 
+## 作业仓库
+
+- 仓库地址：https://github.com/Zstu-Zzz/Final-Work-For-Technical-Wrinting-Class/pull/1
+- [打开作业仓库][(https://github.com/Zstu-Zzz/Final-Work-For-Technical-Wrinting-Class/pull/1)] 
+
 ## 文档结构
 
 | 文档 | 说明 |
