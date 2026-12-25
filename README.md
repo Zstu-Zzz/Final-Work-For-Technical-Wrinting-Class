@@ -8,8 +8,8 @@
 
 ## 作业仓库
 
-- 仓库地址：https://github.com/Zstu-Zzz/My-First-Repository
-- [打开作业仓库](https://github.com/Zstu-Zzz/My-First-Repository)
+- 仓库地址：[https://github.com/Zstu-Zzz/My-First-Repository]
+- [打开作业仓库]([https://github.com/Zstu-Zzz/My-First-Repository])
 
 ## 文档结构
 
