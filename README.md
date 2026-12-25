@@ -9,7 +9,7 @@
 ## 作业仓库
 
 - 仓库地址：https://github.com/Zstu-Zzz/Final-Work-For-Technical-Wrinting-Class/tree/main/Practice.md
-- [打开作业仓库][(https://github.com/Zstu-Zzz/Final-Work-For-Technical-Wrinting-Class/tree/main/Practice.md))] 
+- [打开作业仓库][(https://github.com/Zstu-Zzz/Final-Work-For-Technical-Wrinting-Class/tree/main/Practice.md)] 
 
 ## 文档结构
 
