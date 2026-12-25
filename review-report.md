@@ -22,8 +22,8 @@
 
 ## 反馈与检查
 
-- Session 7 PR 链接：`<https://github.com/Zstu-Zzz/Final-Work-For-Technical-Wrinting-Class/pull/1>`
-- 同伴反馈：`<The content is clear, and the questions are well chosen. I suggest reading through it once more to check the English wording and formatting>`
+- Session 7 PR 链接：`[https://github.com/Zstu-Zzz/Final-Work-For-Technical-Wrinting-Class/pull/1]`
+- 同伴反馈：`[The content is clear, and the questions are well chosen. I suggest reading through it once more to check the English wording and formatting]`
 - 实际检查与结果：
   - README → user-guide.md / faq.md 的相对链接：已核对，可用。
   - 图片引用路径 `images/*.png`：已核对，文件均存在。
